@@ -1,0 +1,27 @@
+{
+  "3": {
+    "vec_contains": 2.3961,
+    "bloom_then_vec": 3.3217,
+    "binary_search": 3.3013
+  },
+  "5": {
+    "vec_contains": 5.9956,
+    "bloom_then_vec": 7.2135,
+    "binary_search": 9.3290
+  },
+  "10": {
+    "vec_contains": 14.972,
+    "bloom_then_vec": 18.773,
+    "binary_search": 23.105
+  },
+  "15": {
+    "vec_contains": 27.027,
+    "bloom_then_vec": 35.418,
+    "binary_search": 31.493
+  },
+  "20": {
+    "vec_contains": 39.844,
+    "bloom_then_vec": 48.180,
+    "binary_search": 50.094
+  }
+}
